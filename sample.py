@@ -8,5 +8,9 @@ Created on Fri Dec 18 12:42:20 2026
 
 def greet():
     print("Hello World!")
+    
+def welcome():
+    print("Welcome to Python!")
 
 greet()
+welcome()
